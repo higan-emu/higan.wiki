@@ -63,3 +63,9 @@ began adding support for more esoteric hardware.
     Creative Commons Non-Commercial licence. It added support for the PC Engine
     CD, and CPU-only emulation for the Nintendo 64.
   - In July 2020, Near decided to retire for real, and released ares v115.
+
+Sources
+-------
+
+  - https://byuu.org/about
+  - higan commit history
