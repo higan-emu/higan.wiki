@@ -5,6 +5,7 @@ higan is a large and complex codebase, but while it's pretty easy to understand 
 A list of things we know, and things we need to find out:
 
   - higan's [[History]]
+  - [[Name changes]]
   - Building higan
       - [[...on Linux|Building on Linux]]
       - [[...on Windows|Building on Windows]]
