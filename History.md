@@ -62,7 +62,8 @@ began adding support for more esoteric hardware.
   - In June 2020, Near made the first public release of ares, v114, under a
     Creative Commons Non-Commercial licence. It added support for the PC Engine
     CD, and CPU-only emulation for the Nintendo 64.
-  - In July 2020, Near decided to retire for real, and released ares v115.
+  - In July 2020, Near decided to retire for real, and released ares v115 under the ISC licence.
+  - In August 2020, the community merged the ares changes back into higan.
 
 Sources
 -------
