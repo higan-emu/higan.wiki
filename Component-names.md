@@ -38,23 +38,87 @@ but also more convenient to use.
 higan-ui
 ========
 
+For most of the project's life,
+higan has only had one user-interface,
+so "higan" referred
+to both the emulation cores
+and the user-interface that presented them to the user.
+
+Once the alternative [byuu][#byuu] interface was added,
+the previous interface was renamed "higan-ui"
+to distinguish it from the "byuu" interface
+and from the emulation cores common to both.
+
 Previously known as:
 
   - luna (from v111 to v115)
-  - higan (from v091 to v110)
-  - bsnes (until v091)
+  - higan (from v107 to v110)
+  - tomoko (from v095 to v106)
+  - ethos (from v089 to v094)
 
 byuu
 ====
 
+Originally,
+"byuu" was the name of higan's author.
+After higan v107 was released with a dramatically more complex UI,
+byuu decided to create a simpler, more approachable UI
+hoping to mirror the popularity of the new bsnes.
+
+However,
+there was no conveniently-available and well-known name like "bsnes"
+for the new interface,
+so he renamed himself "Near" and called the interface "byuu".
+
+Previously known as:
+
+  - lucia (from v111 to v115)
+  - byuu (from v108 to v110)
+
 icarus
 ======
+
+higan's goal was always to document and preserve game console behaviour
+as accurately and concisely as possible,
+but widely-used formats for ROM dumps often omit
+[important information](https://byuu.net/cartridges/boards/).
+It's always possible to guess at the omitted data,
+but putting that code suggests that the original console behaved that way,
+and prevents the emulator from running perfectly legitimate games
+that trick the emulator into guessing wrongly.
+
+byuu's solution was to have higan use a fixed, generic format for ROM dumps,
+and to put all the guess-work in an external tool
+that would convert games into that format.
+
+This tool is called "icarus".
+
+Previously known as:
+
+  - mia (from v111 to v115)
+  - icarus (from v095 to v110)
+  - ananke (from v092 to v094)
+      - Note that ananke was a dynamic library that could be used by higan
+        not a standalone tool
+  - purify (from v088 to v092)
+  - snespurify (from v073 to v087)
+  - snesreader (from v051 to v073)
+      - Note that snesreader was often distributed separately from bsnes,
+        so it is not consistently present in the commit history
 
 nall
 ====
 
 hiro
 ====
+
+Previously known as:
+
+  - phoenix (from v069 to v095)
+  - higan's primary GUI used the third-party Qt library from v040 to v073
+  - hiro (from v028 to v039)
+  - miu (in v027)
+  - libui (from v020 to v027)
 
 ruby
 ====
