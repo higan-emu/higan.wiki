@@ -12,13 +12,13 @@ The umbrella term for the project as a whole.
 
 Depends on:
 
-  - [higan-ui][#higan-ui]
-  - [byuu][#byuu]
-  - [icarus][#icarus]
-  - [ruby][#ruby]
-  - [hiro][#hiro]
-  - [nall][#nall]
-  - [libco][#libco]
+  - [higan-ui](#higan-ui)
+  - [byuu](#byuu)
+  - [icarus](#icarus)
+  - [ruby](#ruby)
+  - [hiro](#hiro)
+  - [nall](#nall)
+  - [libco](#libco)
 
 Previously known as:
 
@@ -45,10 +45,10 @@ but also more convenient to use.
 
 Depends on:
 
-  - [ruby][#ruby]
-  - [hiro][#hiro]
-  - [nall][#nall]
-  - [libco][#libco]
+  - [ruby](#ruby)
+  - [hiro](#hiro)
+  - [nall](#nall)
+  - [libco](#libco)
 
 higan-ui
 ========
@@ -59,18 +59,18 @@ so "higan" referred
 to both the emulation cores
 and the user-interface that presented them to the user.
 
-Once the alternative [byuu][#byuu] interface was added,
+Once the alternative [byuu](#byuu) interface was added,
 the previous interface was renamed "higan-ui"
 to distinguish it from the "byuu" interface
 and from the emulation cores common to both.
 
 Depends on:
 
-  - [icarus][#icarus]
-  - [ruby][#ruby]
-  - [hiro][#hiro]
-  - [nall][#nall]
-  - [libco][#libco]
+  - [icarus](#icarus)
+  - [ruby](#ruby)
+  - [hiro](#hiro)
+  - [nall](#nall)
+  - [libco](#libco)
 
 Previously known as:
 
@@ -86,7 +86,7 @@ Originally,
 "byuu" was the name of higan's author.
 After higan v107 was released with a dramatically more complex UI,
 byuu decided to create a simpler, more approachable UI
-hoping to mirror the popularity of the new [bsnes][#bsnes].
+hoping to mirror the popularity of the new [bsnes](#bsnes).
 
 However,
 there was no conveniently-available and well-known name like "bsnes"
@@ -95,11 +95,11 @@ so he renamed himself "Near" and called the interface "byuu".
 
 Depends on:
 
-  - [icarus][#icarus] (as a library)
-  - [ruby][#ruby]
-  - [hiro][#hiro]
-  - [nall][#nall]
-  - [libco][#libco]
+  - [icarus](#icarus) (as a library)
+  - [ruby](#ruby)
+  - [hiro](#hiro)
+  - [nall](#nall)
+  - [libco](#libco)
 
 Previously known as:
 
@@ -126,9 +126,9 @@ This tool is called "icarus".
 
 Depends on:
 
-  - [hiro][#hiro]
-  - [nall][#nall]
-  - [libco][#libco]
+  - [hiro](#hiro)
+  - [nall](#nall)
+  - [libco](#libco)
 
 Previously known as:
 
@@ -167,7 +167,7 @@ and the standard controls on Windows.
 
 Depends on:
 
-  - [nall][#nall]
+  - [nall](#nall)
 
 Previously known as:
 
@@ -180,7 +180,7 @@ Previously known as:
 ruby
 ====
 
-ruby is the interface between a [hiro][#hiro] application
+ruby is the interface between a [hiro](#hiro) application
 and platform-specific APIs for emulator output and input.
 It displays emulated video through OpenGL or Direct3D with shaders;
 it plays emulated audio through ALSA, OSS, or WASAPI;
@@ -188,8 +188,8 @@ and it reads gamepad, keyboard and mouse input.
 
 Depends on:
 
-  - [hiro][#hiro]
-  - [nall][#nall]
+  - [hiro](#hiro)
+  - [nall](#nall)
 
 libco
 =====
