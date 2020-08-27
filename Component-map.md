@@ -10,6 +10,16 @@ higan
 
 The umbrella term for the project as a whole.
 
+Depends on:
+
+  - [higan-ui][#higan-ui]
+  - [byuu][#byuu]
+  - [icarus][#icarus]
+  - [ruby][#ruby]
+  - [hiro][#hiro]
+  - [nall][#nall]
+  - [libco][#libco]
+
 Previously known as:
 
   - ares (from v111 to v115)
@@ -33,6 +43,13 @@ Where higan focuses on accurate emulation and simple code,
 bsnes adds a lot of features that make the code more complex,
 but also more convenient to use.
 
+Depends on:
+
+  - [ruby][#ruby]
+  - [hiro][#hiro]
+  - [nall][#nall]
+  - [libco][#libco]
+
 higan-ui
 ========
 
@@ -46,6 +63,14 @@ Once the alternative [byuu][#byuu] interface was added,
 the previous interface was renamed "higan-ui"
 to distinguish it from the "byuu" interface
 and from the emulation cores common to both.
+
+Depends on:
+
+  - [icarus][#icarus]
+  - [ruby][#ruby]
+  - [hiro][#hiro]
+  - [nall][#nall]
+  - [libco][#libco]
 
 Previously known as:
 
@@ -67,6 +92,14 @@ However,
 there was no conveniently-available and well-known name like "bsnes"
 for the new interface,
 so he renamed himself "Near" and called the interface "byuu".
+
+Depends on:
+
+  - [icarus][#icarus] (as a library)
+  - [ruby][#ruby]
+  - [hiro][#hiro]
+  - [nall][#nall]
+  - [libco][#libco]
 
 Previously known as:
 
@@ -90,6 +123,12 @@ and to put all the guess-work in an external tool
 that would convert games into that format.
 
 This tool is called "icarus".
+
+Depends on:
+
+  - [hiro][#hiro]
+  - [nall][#nall]
+  - [libco][#libco]
 
 Previously known as:
 
@@ -126,6 +165,10 @@ GTK+ or Qt on Linux/BSD,
 Cocoa on macOS,
 and the standard controls on Windows.
 
+Depends on:
+
+  - [nall][#nall]
+
 Previously known as:
 
   - phoenix (from v069 to v095)
@@ -142,6 +185,11 @@ and platform-specific APIs for emulator output and input.
 It displays emulated video through OpenGL or Direct3D with shaders;
 it plays emulated audio through ALSA, OSS, or WASAPI;
 and it reads gamepad, keyboard and mouse input.
+
+Depends on:
+
+  - [hiro][#hiro]
+  - [nall][#nall]
 
 libco
 =====
