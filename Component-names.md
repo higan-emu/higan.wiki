@@ -1,5 +1,3 @@
-# WIP
-
 higan is made up of various components,
 some of which have been renamed over the years,
 some of which have been replaced.
@@ -63,7 +61,7 @@ Originally,
 "byuu" was the name of higan's author.
 After higan v107 was released with a dramatically more complex UI,
 byuu decided to create a simpler, more approachable UI
-hoping to mirror the popularity of the new bsnes.
+hoping to mirror the popularity of the new [bsnes][#bsnes].
 
 However,
 there was no conveniently-available and well-known name like "bsnes"
@@ -109,8 +107,24 @@ Previously known as:
 nall
 ====
 
+nall is byuu's alternative to the C++ standard library.
+As well as providing standard functionality
+like string processing and data structures,
+it also provides code shared between byuu's various projects,
+like cryptography algorithms,
+audio and image processing,
+and cross-platform filesystem handling.
+
 hiro
 ====
+
+hiro is the cross-platform GUI toolkit
+that higan uses.
+Unlike other cross-platfrom GUI toolkits,
+it uses native widgets on each supported platform:
+GTK+ or Qt on Linux/BSD,
+Cocoa on macOS,
+and the standard controls on Windows.
 
 Previously known as:
 
@@ -123,5 +137,17 @@ Previously known as:
 ruby
 ====
 
+ruby is the interface between a [hiro][#hiro] application
+and platform-specific APIs for emulator output and input.
+It displays emulated video through OpenGL or Direct3D with shaders;
+it plays emulated audio through ALSA, OSS, or WASAPI;
+and it reads gamepad, keyboard and mouse input.
+
 libco
 =====
+
+libco is a
+[cooperative multithreading](https://byuu.net/design/cooperative-threading/)
+library,
+which allows higan's code to describe each system component separately,
+but to run nearly as fast as if every component were woven together.
