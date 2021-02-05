@@ -13,6 +13,8 @@ A list of things we know, and things we need to find out:
       - [[...on FreeBSD|Building on FreeBSD]]
       - [[Compilation options]] and how to set them
   - Using higan
+      - [[Required firmware files|Firmware]]
+      - [[Why Game Paks?|Game Paks]]
   - Developing higan
       - [[Using an IDE]]
       - [[nall API guide]]
