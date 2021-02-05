@@ -34,7 +34,7 @@ Run icarus first. **Do not run higan first.** If you run higan first, then higan
 will not see the icarus-generated game paks, and will default to the wrong path.
 I'll talk about how to handle this case anyway later in this guide.
 
-![icarus on first run](/images/higan/user-guide/icarus-first-run.png)
+![icarus on first run](user-guide/icarus-first-run.png)
 
 You're initially greeted with a list of all systems that higan currently
 supports. In this guide, we're going to walk through setup with the SNES
@@ -51,7 +51,7 @@ you won't want to change it.
 
 Instead, hit import at the bottom right to import a new game ROM file.
 
-![icarus import window](/images/higan/user-guide/icarus-import.png)
+![icarus import window](user-guide/icarus-import.png)
 
 Navigate to where your game ROMs are stored, and from here you can double-click
 to import games. You can multi-select files here to import many games at once.
@@ -61,7 +61,7 @@ case, it's your choice.
 
 Hit open once your games are selected.
 
-![icarus import log](/images/higan/user-guide/icarus-imported.png)
+![icarus import log](user-guide/icarus-imported.png)
 
 Once you've imported the games, a completion log will be displayed. If the ROM
 image wasn't recognized as valid, or if firmware was missing, you will be able
@@ -71,7 +71,7 @@ and place them next to the game ROMs, and then try importing the games again.
 
 Now hit close.
 
-![icarus after importing games](/images/higan/user-guide/icarus-completed.png)
+![icarus after importing games](user-guide/icarus-completed.png)
 
 Now you're brought back to the main window where you can see all of the games in
 your library. From here, you can import games for other systems, or stop.
@@ -84,7 +84,7 @@ inside your home directory, which is where higan will try to look for them.
 
 We can now launch higan:
 
-![higan on first run](/images/higan/user-guide/higan-first-run.png)
+![higan on first run](user-guide/higan-first-run.png)
 
 We are initially greeted with a rather empty window. Note that non-beta releases
 will have systems pre-populated here, but as the point is to gather feedback, I
@@ -97,7 +97,7 @@ The bottom-half is the system panels region.
 
 Let's start first by configuring drivers and hotkeys:
 
-![higan settings dropdown](/images/higan/user-guide/higan-settings.png)
+![higan settings dropdown](user-guide/higan-settings.png)
 
 By opening the drop-down at the top-left of the system panels, you can change to
 the settings panels.
@@ -106,7 +106,7 @@ First, there's a slight issue on Windows with mouse capture using the new
 multi-monitor support, so to fix that, choose `Video` on the left and then
 check the `Exclusive` box, like so:
 
-![higan video settings](/images/higan/user-guide/higan-settings-video.png)
+![higan video settings](user-guide/higan-settings-video.png)
 
 There's another slight glitch with the GUI on Windows where sometimes the GUI
 widgets won't be placed correctly and will overlap each other. Simply change
@@ -115,12 +115,12 @@ correct this.
 
 You'll likely want to configure audio as well:
 
-![higan audio settings](/images/higan/user-guide/higan-settings-audio.png)
+![higan audio settings](user-guide/higan-settings-audio.png)
 
 And again because this is a beta, there are no hotkey assignments set out of the
 box, so do that now:
 
-![higan hotkey settings](/images/higan/user-guide/higan-settings-hotkeys.png)
+![higan hotkey settings](user-guide/higan-settings-hotkeys.png)
 
 While setting up your hotkeys, note that no hotkeys will fire while the hotkeys
 panel is open. This is so that you can eg map the fullscreen toggle without
@@ -138,7 +138,7 @@ From the top-left of the higan main window, choose System → Create to begin
 creating a new system. This will switch your panel dropdown to `Systems` and
 present you with a list of supported systems on the right:
 
-![higan system creation list](/images/higan/user-guide/higan-system-creation.png)
+![higan system creation list](user-guide/higan-system-creation.png)
 
 Choose the system you want, and you will see a name box appear at the bottom
 right. You can name the system anything you want. The reason for the naming here
@@ -153,7 +153,7 @@ the next time you run higan (barring any bugs.)
 
 Now hit create, and the system will appear on the left:
 
-![higan system created](/images/higan/user-guide/higan-system-launch.png)
+![higan system created](user-guide/higan-system-launch.png)
 
 Double-click on a system on the left to launch it. You will see the menubar
 change to indicate the currently active system. You can always select the system
@@ -164,7 +164,7 @@ Now that we're in an active system profile, connect a cartridge that was
 previously imported by choosing the `Cartridge Port` option from the list at
 the bottom left:
 
-![higan cartridge connection screen](/images/higan/user-guide/higan-cartridge-connect.png)
+![higan cartridge connection screen](user-guide/higan-cartridge-connect.png)
 
 Double-click a game from this list to connect the cartridge to the system. You
 will see the list change to show the connected cart afterward. You can go back
@@ -177,7 +177,7 @@ power on the system without a cartridge connected, so please be careful.
 Now remember before how I said to run icarus first? The reason is because if you
 don't, this will happen:
 
-![Running higan before icarus](/images/higan/user-guide/higan-before-icarus.png)
+![Running higan before icarus](user-guide/higan-before-icarus.png)
 
 What you'll notice here is the path is set to "./Systems/Famicom/Famicom
 Cartridge/" instead of the desired "~/Emulation/Famicom" where icarus will
@@ -207,7 +207,7 @@ Emulation folder instead for your current system.
 Now let's create a gamepad by going to `Controller Port 1` and selecting
 Gamepad on the right:
 
-![higan gamepad connection panel](/images/higan/user-guide/higan-gamepad-connect.png)
+![higan gamepad connection panel](user-guide/higan-gamepad-connect.png)
 
 (note how the path this time defaults to being inside the system profile you
 created, as discussed above.)
@@ -215,7 +215,7 @@ created, as discussed above.)
 Double-click on the entry and you'll get a window to assign a name for the
 gamepad:
 
-![higan gamepad naming window](/images/higan/user-guide/higan-gamepad-create-name.png)
+![higan gamepad naming window](user-guide/higan-gamepad-create-name.png)
 
 The default name will be the name of the device, in this case `Gamepad`, but
 you'll need to have unique names for each controller port, so I recommend
@@ -236,7 +236,7 @@ that hard-code Super Multitap emulation as four gamepads.
 Back to the setup: choose your new gamepad that has now appeared in the system
 tree on the left, and assign mappings to it:
 
-![higan gamepad assignment](/images/higan/user-guide/higan-gamepad-assign.png)
+![higan gamepad assignment](user-guide/higan-gamepad-assign.png)
 
 It's easiest to hit `Assign All` at the bottom right and map all inputs at
 once, but you can also double-click individual entries to map them one at a time
@@ -245,22 +245,22 @@ if you prefer.
 Finally, you might want to resize the window or change some other settings, so
 go to the menubar and choose `Settings`:
 
-![higan settings menu](/images/higan/user-guide/higan-menu.png)
+![higan settings menu](user-guide/higan-menu.png)
 
 At this point, the setup is finally completed and we can start running games.
 Choose Super Famicom → Power to begin playing the connected game pak:
 
-![higan system menu](/images/higan/user-guide/higan-system-power-on.png)
+![higan system menu](user-guide/higan-system-power-on.png)
 
 And with that, we finally have a game running and playable:
 
-![higan running The Legend of Zelda: A Link to the Past](/images/higan/user-guide/higan-system-running.png)
+![higan running The Legend of Zelda: A Link to the Past](user-guide/higan-system-running.png)
 
 If you'd like to hide the panels while playing, you can do so from the Settings
 menu by unchecking `Show System Panels`, or by using the hotkey mappigng to
 toggle them on and off.
 
-![higan running without panels](/images/higan/user-guide/higan-hidden-panels.png)
+![higan running without panels](user-guide/higan-hidden-panels.png)
 
 Note that you will need to turn the panels back again in order to change games,
 systems, settings, etc. But while playing you can hide it at least.
@@ -275,7 +275,7 @@ So instead, I'm moving toward having filters in the panel dropdown at the
 top-left. Choose this and you can select `Ports` to see only peripheral slots
 for things such as cartridges and controllers:
 
-![higan port filter](/images/higan/user-guide/higan-ports.png)
+![higan port filter](user-guide/higan-ports.png)
 
 There's also an `Events` filter which is used for creating debugging trace
 logs of CPU instructions and interrupts (and in the future, even more events.)
