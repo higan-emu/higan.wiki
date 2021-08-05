@@ -52,30 +52,17 @@ Building
         the folder containing the higan source code
         onto the terminal (which types in the correct path),
         then hit Enter in the terminal to change to that directory
- 1. To build the simplified UI:
+ 1. Build the executables:
 
-        # Delete previous build results
-        rm -rf build 
-        # A fresh directory for a fresh build
-        mkdir -p build
-        # Build the executable
-        mingw-make -C byuu
-        # Stage everything in the build directory
-        mkdir -p build/Firmware
-        cp -ar byuu/out/* build/
-        cp -ar extras/byuu/* build/
-        cp -ar extras/both/* build/
-
-    ...and then run `build\byuu.exe` to try it out.
- 1. To build the complex UI:
-
-        # Delete previous build results
-        rm -rf build 
-        # A fresh directory for a fresh build
-        mkdir -p build
-        # Build the executables
         mingw-make -C icarus
         mingw-make -C higan-ui
+
+ 1. Package everything ready to be used:
+
+        # Delete previous build results
+        rm -rf build 
+        # A fresh directory for a fresh build
+        mkdir -p build
         # Stage everything into the build directory
         mkdir -p build/Systems
         cp -ar higan-ui/out/* build/
@@ -83,7 +70,6 @@ Building
         cp -a higan/System build/Templates
         cp -a icarus/Database build/
         cp -a icarus/Firmware build/
-        cp -ar extras/higan/* build/
-        cp -ar extras/both/* build/
+        cp -ar extras/* build/
 
-    ...and then run `build\higan-ui.exe` to try it out.
+  1. Run `build\higan-ui.exe` to try it out.
