@@ -54,8 +54,8 @@ Building
         then hit Enter in the terminal to change to that directory
  1. Build the executables:
 
-        mingw-make -C icarus
-        mingw-make -C higan-ui
+        mingw32-make -C icarus
+        mingw32-make -C higan-ui
 
  1. Package everything ready to be used:
 
