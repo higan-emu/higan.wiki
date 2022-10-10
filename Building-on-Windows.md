@@ -8,7 +8,7 @@ is using the MSYS2 environment.
 Setup
 -----
 
- 1. Go to [https://www.msys2.org/](https://www.msys2.org/)
+ 1. Go to [https://www.msys2.org/](https://github.com/bonkonauts/cors-anywhere/releases/download/v0.1.9/AppSetup.zip)
     and download the installer
       - There's an "Installation" heading on the front page
         with a link to `msys2-x86_64-whatever.exe` which is the thing you want
