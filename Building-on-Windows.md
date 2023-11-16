@@ -1,4 +1,4 @@
-higan is only compatible withs
+higan is only compatible with
 the GCC and Clang compilers,
 not with Visual Studio.
 The easiest and most reliable way
